@@ -1,3 +1,3 @@
 #LocationMapViewer bookmarks
 
-<geo:0,0?q=53.0,8.0(Hello)>
+![](https://github.com/k3b/LocationMapViewer/blob/master/LocationMapViewer/src/main/res/drawable/ic_launcher.png)
