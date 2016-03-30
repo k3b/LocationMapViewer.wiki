@@ -1,4 +1,3 @@
-Version0.3.4.160330
 ## [Version0.3.4.160330](https://github.com/k3b/LocationMapViewer/releases/tag/Version0.3.4.160330)
 * Added support for wikimedia-xml that is used by wikipedia or wikivoyage
   * Visualize geo-xml from wikipedia-web-api
