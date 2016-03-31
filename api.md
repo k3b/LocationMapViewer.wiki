@@ -26,7 +26,7 @@ Currently LocationMapViewer supports these actions:
 * show a map: **Intent.ACTION_VIEW**
 * select a location from  a map: **Intent.ACTION_PICK**
 
-PICK-s result location is returned to the callers onActivityResult as a [geo uri](data#geo).
+PICK-s result location is returned to the callers onActivityResult as a [geo uri](https://github.com/k3b/k3b-geoHelper/wiki/data#geo).
 
 Example:
 
@@ -41,10 +41,10 @@ Data uri and data type determine the primary content of the map:
 
 ### <a name='geo'>data-uri="geo:..."</a>
 
-If you set data-uri to a [geo uri](data#geo) without a mimetype this location will be shown as a
-[point-of-interest](data#marker) and as [visible region of the world](data#region) in the [map](map#marker)
+If you set data-uri to a [geo uri](https://github.com/k3b/k3b-geoHelper/wiki/data#geo) without a mimetype this location will be shown as a
+[point-of-interest](https://github.com/k3b/k3b-geoHelper/wiki/data#marker) and as [visible region of the world](https://github.com/k3b/k3b-geoHelper/wiki/data#region) in the [map](map#marker)
 
-if you do not supply a [z=zoomLevel](data#z) the last zoomlevel will be used
+if you do not supply a [z=zoomLevel](https://github.com/k3b/k3b-geoHelper/wiki/data#z) the last zoomlevel will be used
 
 Example:
 
@@ -53,21 +53,21 @@ Example:
 ### <a name='file'>data-uri as local file-uri "file://..." or internet-uri "http:..." or "https:..."</a>
 
 If you set the data-uri to a local file or as internet http(s) the content of the file will be loaded as
-[points-of-interest](data#marker) in the [map](map#marker).
+[points-of-interest](https://github.com/k3b/k3b-geoHelper/wiki/data#marker) in the [map](map#marker).
 
-The [visible region of the world](data#region) will be the center of the data and the
-[z=zoomLevel](data#z) will be be adjusted so that all points will be visible.
+The [visible region of the world](https://github.com/k3b/k3b-geoHelper/wiki/data#region) will be the center of the data and the
+[z=zoomLevel](https://github.com/k3b/k3b-geoHelper/wiki/data#z) will be be adjusted so that all points will be visible.
 
 LocationMapViewer supports these formats:
 
-* [gpx-1.0 and gpx-1.1](data#gpx)
+* [gpx-1.0 and gpx-1.1](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx)
     * file-extension ".gpx" or
     * mimeType "application/xml+gpx"
-* [kml-2.2](data#kml)
+* [kml-2.2](https://github.com/k3b/k3b-geoHelper/wiki/data#kml)
     * file-extension ".kml" or
     * mimeType "application/vnd.google-earth.kml+xml" or
     * mimeType "application/xml+kml"
-* [poi](data#poi)
+* [poi](https://github.com/k3b/k3b-geoHelper/wiki/data#poi)
     * file-extension ".poi" or
     * mimeType "application/xml+poi"
 
@@ -102,27 +102,27 @@ as the app's title.
 ## <a name='extra-pois'>Additional points-of-interest **EXTRA_POIS**</a>
 
 You can start LocationMapViewer with [intent geo data-uri](api#geo) and use EXTRA_POIS
-to put additional [points-of-interest](data#marker) into the [map](map#marker).
+to put additional [points-of-interest](https://github.com/k3b/k3b-geoHelper/wiki/data#marker) into the [map](map#marker).
 
-If the [intent geo data-uri](api#geo) does not have a [z=zoomLevel](data#z) the zoomlevel will be
+If the [intent geo data-uri](api#geo) does not have a [z=zoomLevel](https://github.com/k3b/k3b-geoHelper/wiki/data#z) the zoomlevel will be
 adjusted so that all points will be visible.
 
 LocationMapViewer supports these EXTRA_POI formats:
 
-* [geo uri's](data#geo) separated by cr/lf
-* [poi](data#poi) xml fragments
-* [gpx-1.0 and gpx-1.1](data#gpx) xml fragments
-* [kml-2.2](data#kml) xml fragments
+* [geo uri's](https://github.com/k3b/k3b-geoHelper/wiki/data#geo) separated by cr/lf
+* [poi](https://github.com/k3b/k3b-geoHelper/wiki/data#poi) xml fragments
+* [gpx-1.0 and gpx-1.1](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx) xml fragments
+* [kml-2.2](https://github.com/k3b/k3b-geoHelper/wiki/data#kml) xml fragments
 
 Xml fragment means xml without the root xml element.
 
 Examples:
 
-* mapIntent.putExtra( **"de.k3b.POIS"** , "geo:53.2,8.8\ngeo:53.4,8.3"); // [geo uri's](data#geo)
-* mapIntent.putExtra( "de.k3b.POIS" , "&lt;poi ll='53.2,8.8'/>\n&lt;poi ll='53.4,8.3'/>"); // [poi](data#poi)
-* mapIntent.putExtra( "de.k3b.POIS" , "&lt;wpt lat='53.2' lon='8.8'/>\n&lt;wpt lat='53.4' lon='8.3'/>"); // [gpx-1.0](data#gpx)
-* mapIntent.putExtra( "de.k3b.POIS" , "&lt;trkpt lat='53.2' lon='8.8'/>\n&lt;trkpt lat='53.4' lon='8.3'/>"); // [gpx-1.1](data#gpx)
-* mapIntent.putExtra( "de.k3b.POIS" , "&lt;coordinates>8.8,53.2&lt;/coordinates>\n&lt;coordinates>8.3,53.4&lt;/coordinates>"); // [kml-2.2](data#kml)
+* mapIntent.putExtra( **"de.k3b.POIS"** , "geo:53.2,8.8\ngeo:53.4,8.3"); // [geo uri's](https://github.com/k3b/k3b-geoHelper/wiki/data#geo)
+* mapIntent.putExtra( "de.k3b.POIS" , "&lt;poi ll='53.2,8.8'/>\n&lt;poi ll='53.4,8.3'/>"); // [poi](https://github.com/k3b/k3b-geoHelper/wiki/data#poi)
+* mapIntent.putExtra( "de.k3b.POIS" , "&lt;wpt lat='53.2' lon='8.8'/>\n&lt;wpt lat='53.4' lon='8.3'/>"); // [gpx-1.0](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx)
+* mapIntent.putExtra( "de.k3b.POIS" , "&lt;trkpt lat='53.2' lon='8.8'/>\n&lt;trkpt lat='53.4' lon='8.3'/>"); // [gpx-1.1](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx)
+* mapIntent.putExtra( "de.k3b.POIS" , "&lt;coordinates>8.8,53.2&lt;/coordinates>\n&lt;coordinates>8.3,53.4&lt;/coordinates>"); // [kml-2.2](https://github.com/k3b/k3b-geoHelper/wiki/data#kml)
 
 
 ## Example LocationMapViewer as a <a name='example'>geo-picker</a>
@@ -155,7 +155,7 @@ You can move it by long-pressing and then moving it.
 ![](https://github.com/k3b/LocationMapViewer/blob/master/wiki/png/picker.png settings.png)
 
 After pressing the [OK] button in the lower left corner this location is returned
-to the callers onActivityResult as a [geo uri](data#geo)
+to the callers onActivityResult as a [geo uri](https://github.com/k3b/k3b-geoHelper/wiki/data#geo)
 
 <pre>
     /** Process the result location of the geo-picker  */
