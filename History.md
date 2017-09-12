@@ -1,6 +1,3 @@
-        // fdroid 13.8.2016 (5) versionName "0.3.5.160813"
-        // fdroid 13.8.2016 (6) versionName "0.3.5.170911"
-
 ## [Version 0.3.5.170911 (6) Bugfix](https://github.com/k3b/LocationMapViewer/releases/tag/v0.3.5.170911)		
 		
 * [#11: Bugfix Crash](https://github.com/k3b/LocationMapViewer/issues/11) 
