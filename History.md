@@ -15,7 +15,7 @@
   * Visualize geo-xml from wikipedia-web-api
     * example https://de.wikivoyage.org/w/api.php?action=query&format=xml&prop=coordinates|info|pageimages&inprop=url&piprop=thumbnail&generator=geosearch&ggscoord=28.12722|-15.43139&ggsradius=10000&ggslimit=5&pilimit=5
   * Infer links from wikipedia kml
-    * example: https://tools.wmflabs.org/kmlexport/?article=Category:Gran_Canaria&linksfrom=1&l=3
+    * example: https://kmlexport.toolforge.org/?article=Category:Gran_Canaria&linksfrom=1&l=3
 
 ## [Version 0.3.3.150506](https://github.com/k3b/LocationMapViewer/releases/tag/Version0.3.3.150506)
 * [#3](https://github.com/k3b/LocationMapViewer/issues/3) added support for [geo-bookmarks](bookmarks)
