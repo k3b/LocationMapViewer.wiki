@@ -29,7 +29,8 @@ An android app that can display geografic info in a [map](map).
 
 ### <a name='requirements'>Minimal requirements:</a>
 
-* Android 2.3.7 (API 10),
+* Version 0.3.5.170911 and below: Android 2.3.7 (API 10),
+* Version 0.3.7.210429 and later: Android 4.1 (API 16),
 * internet/wifi-connection to download geodata and a SD-Card to cache geodata<br/>
 * Licence: [GPLv3](http://www.gnu.org/licenses/gpl-3.0)<br/>
 
