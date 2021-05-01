@@ -1,11 +1,12 @@
 #LocationMapViewer ![](https://github.com/k3b/LocationMapViewer/blob/master/LocationMapViewer/src/main/res/drawable/ic_launcher.png)
 
-An android app that can display geografic info in a [map](map).
+An android app to display geografic information from url or local gpx/kml file in a [map](map).
 
-![](https://github.com/k3b/LocationMapViewer/blob/master/wiki/png/app-map-menu.png)
+![](https://github.com/k3b/LocationMapViewer/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1-LocationMapViewer.png)
 
 ## <a name='features'>Features:</a>
 
+* Every geo info is displayed as a bubble. If you click on a bubble you get a popup window that displays title, description and a link.
 * Support for displaying [gpx](https://github.com/k3b/k3b-geoHelper/wiki/data#gpx), [kml](https://github.com/k3b/k3b-geoHelper/wiki/data#kml) or [poi](https://github.com/k3b/k3b-geoHelper/wiki/data#poi) files
     * Example: open a gpx or kml file in an android filemanager
     * Example: open a link to a gpx or kml file in an android webbrowser
