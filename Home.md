@@ -13,6 +13,11 @@ An android app to display geografic information from url or local gpx/kml file i
 * Support for [geo-uri-s](https://github.com/k3b/k3b-geoHelper/wiki/data#geo)
     * Example: open a link to a geo uri in an android webbrowser.
         * &lt;a href='geo:0,0?q=53.0,8.0(Hello)'><a href='geo:0,0?q=53.0,8.0(Hello)'>geo:0,0?q=53.0,8.0(Hello)</a> &lt;/a>
+* Support for pupular online map services
+    * https://maps.google.com
+    * https://www.openstreetmap.org https://openstreetmap.org
+    * https://maps.yandex.ru and https://maps.yandex.com
+    * https://here.com , https://www.here.com, https://goto.here.com ....
 * Support for [geo-bookmarks](bookmarks)
     * to remember and quickly navigate to named latitude/longitude/zoomlevel
 * Can work offline (without internet/wifi) once geodata is downloaded and cached.
