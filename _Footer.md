@@ -1,0 +1,1 @@
+https://github.com/k3b/LocationMapViewer.wiki.git
